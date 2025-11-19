@@ -18,6 +18,8 @@ function contarPalabras(texto) {
 
     return palabras;
 }
+console.log("Palabras:", contarPalabras("Hola mundo esto es un texto"));
+
 
 // 2. Contar signos de puntuación
 function contarSignos(texto) {
@@ -32,6 +34,7 @@ function contarSignos(texto) {
 
     return total;
 }
+console.log("Signos:", contarSignos("Hola, ¿cómo estás? ¡Bien!"));
 
 // 3. Contar vocales
 function contarVocales(texto) {
@@ -46,6 +49,8 @@ function contarVocales(texto) {
 
     return total;
 }
+console.log("Vocales:", contarVocales("Hola Mundo"));
+
 
 // 4. Contar consonantes
 function contarConsonantes(texto) {
@@ -55,13 +60,11 @@ function contarConsonantes(texto) {
     for (let i = 0; i < texto.length; i++) {
         let c = texto[i];
 
-        // verificar letra
         let esLetra =
             (c >= 'a' && c <= 'z') ||
             (c >= 'A' && c <= 'Z');
 
         if (esLetra) {
-            // verificar que NO sea vocal
             let esVocal = false;
             for (let j = 0; j < vocales.length; j++) {
                 if (c === vocales[j]) esVocal = true;
@@ -72,6 +75,8 @@ function contarConsonantes(texto) {
     }
     return total;
 }
+console.log("Consonantes:", contarConsonantes("Hola Mundo"));
+
 
 // 5. Contar dígitos
 function contarDigitos(texto) {
@@ -85,6 +90,8 @@ function contarDigitos(texto) {
 
     return total;
 }
+console.log("Dígitos:", contarDigitos("Tengo 2 perros y 3 gatos"));
+
 
 // 6. Palabras que empiezan con mayúscula
 function palabrasMayus(texto) {
@@ -104,6 +111,8 @@ function palabrasMayus(texto) {
 
     return total;
 }
+console.log("Palabras con mayúscula:", palabrasMayus("Hola mundo Esto Es Una Prueba"));
+
 
 // 7. Palabras que empiezan con minúscula
 function palabrasMinus(texto) {
@@ -123,6 +132,8 @@ function palabrasMinus(texto) {
 
     return total;
 }
+console.log("Palabras con minúscula:", palabrasMinus("hola Mundo esto Es una Prueba"));
+
 
 // 8. Contar párrafos
 function contarParrafos(texto) {
@@ -134,6 +145,8 @@ function contarParrafos(texto) {
     }
     return parrafos;
 }
+console.log("Párrafos:", contarParrafos("Hola\nEsto es un párrafo\notro más"));
+
 
 // 9. Invertir texto
 function invertirTexto(texto) {
@@ -145,11 +158,15 @@ function invertirTexto(texto) {
 
     return nuevo;
 }
+console.log("Texto invertido:", invertirTexto("Hola Mundo"));
 
-// 10. Contar todos los caracteres
+
+// 10. Contar caracteres
 function contarCaracteres(texto) {
     return texto.length;
 }
+console.log("Caracteres:", contarCaracteres("Hola mundo"));
+
 
 // 11. Buscar una palabra
 function buscarPalabra(texto, palabra) {
@@ -170,6 +187,8 @@ function buscarPalabra(texto, palabra) {
 
     return false;
 }
+console.log("¿Existe la palabra?:", buscarPalabra("Hola mundo como estas", "mundo"));
+
 
 // 12. Contar un carácter específico
 function contarCaracter(texto, caracter) {
@@ -181,8 +200,10 @@ function contarCaracter(texto, caracter) {
 
     return total;
 }
+console.log("Carácter repetido:", contarCaracter("banana", "a"));
 
-// 13. Contar caracteres en posiciones pares
+
+// 13. Caracteres en posiciones pares
 function caracteresPares(texto) {
     let total = 0;
 
@@ -192,8 +213,10 @@ function caracteresPares(texto) {
 
     return total;
 }
+console.log("Pares:", caracteresPares("abcdefg"));
 
-// 14. Contar caracteres en posiciones impares
+
+// 14. Caracteres impares
 function caracteresImpares(texto) {
     let total = 0;
 
@@ -203,6 +226,8 @@ function caracteresImpares(texto) {
 
     return total;
 }
+console.log("Impares:", caracteresImpares("abcdefg"));
+
 
 // 15. Agregar texto al inicio y al final
 function agregarTexto(texto, fragmento) {
@@ -214,3 +239,4 @@ function agregarTexto(texto, fragmento) {
         final: final
     };
 }
+console.log("Agregar texto:", agregarTexto("Hola", "Amigo"));
